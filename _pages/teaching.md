@@ -34,6 +34,9 @@ As Teaching Assistant
 
 In the following courses, I served as a teaching assistant, organizing and leading the exercise classes. Additionally, I occasionally assisted with grading homework and exams.
 
+**Analysis I**\
+Undergraduate Course at UHH, Fall 2026
+
 **Fundamental Concepts of Arithmetic**\
 Undergraduate Course at UHH, Spring 2026
 

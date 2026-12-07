@@ -1,16 +1,18 @@
 ---
 permalink: /
 title: "About Me"
+description: "Mathematical statistician working on missing data, censored data, regression, model validation, and generative models."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a Postdoctoral Researcher at University of Hamburg, working in [Johannes Lederer](https://johanneslederer.com/)’s Research Group. My current research focuses on the mathematical foundations of artificial intelligence, where I aim to deepen our understanding of the underlying principles driving modern machine learning models. Specifically, I am interested in bridging the gap between mathematical theory and the rapid empirical advancements in the field. By developing a rigorous mathematical framework, I believe we can not only justify the widespread application of these models but also identify ways to improve and enhance their performance.
+Hi, I'm Gitte, a mathematical statistician who develops methods and software for working with complex, imperfect data. I hold a PhD in Mathematics from the University of Wisconsin-Milwaukee (2024) and am currently a postdoctoral researcher at the University of Hamburg.
 
-I earned my PhD in Mathematics from University of Wisconsin-Milwaukee, where I was mentored by [Gerhard Dikta](https://www.fh-aachen.de/en/people/dikta) and [Richard Stockbridge](https://uwm.edu/math/people/stockbridge-richard/). 
-In my postdoctoral position, I aim to broaden my research expertise and explore potential areas for future collaboration. I am particularly interested in working with researchers exploring theoretical guarantees for generative models and imputation methods, as well as those in related fields such as mathematical statistics and machine learning.
+My research is in mathematical data science, with a focus on statistical and machine learning methods for data that is incomplete or only partially observed. I work on missing data and censored data, on generative models, and on regression and model validation. A common thread is guarantees: I want to know, and be able to prove, when a method can be trusted. My recent work on generative modeling under missing data was accepted at NeurIPS 2026.
 
-I am always eager to connect with fellow researchers, so feel free to reach out if you're interested in potential collaborations or discussions on mathematical data science and related topics.
+A guarantee is most useful when others can try the method themselves, so I implement my work as open-source software. I have released an R package on CRAN ([gofreg](https://github.com/gkremling/gofreg)) and a Python package on PyPI ([FLOWGEM](https://github.com/gkremling/FLOWGEM-package)), both with code on GitHub. Just as important to me is explaining the ideas behind the methods and discussing them with others: I have taught mathematics and statistics at undergraduate and graduate level, and have presented my work at conferences and seminars across Europe and the US.
+
+If you're working on problems involving incomplete or messy data, or on the reliability of statistical and machine learning methods, feel free to get in touch!
 

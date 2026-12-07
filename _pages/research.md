@@ -9,9 +9,13 @@ See also my [Google scholar page](https://scholar.google.com/citations?user=-W-Q
 Publications and Preprints
 ---
 
+[Asymptotics of Nonparametric Estimation under General Non-monotone MAR Missingness: A Nonparametric Maximum Likelihood Approach](https://arxiv.org/abs/2608.10113)\
+Y. Zou, H. Hu, **G. Kremling**, and J. Näf\
+Submitted for publication (currently under review), 2026
+
 [Generative Modeling under Non-Monotonic MAR Missingness via Approximate Wasserstein Gradient Flows](https://arxiv.org/abs/2604.04567)\
 **G. Kremling**, J. Näf and J. Lederer\
-Accepted for publication at NeurIPS 2026
+Accepted at NeurIPS 2026
 
 [Non-asymptotic error bounds for probability flow ODEs under weak log-concavity](https://arxiv.org/abs/2510.17608)\
 **G. Kremling**, F. Iafrate, M. Taheri and J. Lederer\
@@ -33,9 +37,9 @@ Published in *Communications in Applied Mathematics and Computational Science*, 
 Software
 ---
 
-[Python tool *FLOWGEM*: FLOW-based GEeneration for Missing data](https://github.com/gkremling/FLOWGEM)\
+[Python package *FLOWGEM*: FLOW-based GEeneration for Missing data](https://github.com/gkremling/FLOWGEM-package)\
 **G.Kremling**\
-Available on GitHub, 2026
+Available on PyPI and GitHub, 2026
 
 [R-package *gofreg*: Bootstrap-Based Goodness-of-Fit Tests for Parametric Regression](https://CRAN.R-project.org/package=gofreg)\
 **G.Kremling**\
@@ -44,6 +48,10 @@ Published on CRAN, 2024
 
 Presentations
 ---
+
+Poster at **Conference on Neural Information Processing Systems (NeurIPS)**, Paris, France in **Dec 2026**
+
+Invited Talk at **SIAM Conference on Mathematics of Data Science**, Salt Lake City, USA in **Nov 2026**
 
 Invited Seminar Talk at **Research Institute for Statistics and Information Science, University of Geneva**, Geneva, Switzerland in **Sep 2026**
 
